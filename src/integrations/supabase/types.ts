@@ -25,6 +25,7 @@ export type Database = {
           reason: string | null
           to_location_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -76,6 +77,7 @@ export type Database = {
           id: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -107,6 +109,7 @@ export type Database = {
           quantity: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           acquisition_date?: string | null
           asset_value?: number | null
@@ -172,6 +175,7 @@ export type Database = {
           return_notes: string | null
           status: Database["public"]["Enums"]["loan_status"]
         }
+        ComputedFields: never
         Insert: {
           actual_return_date?: string | null
           approved_by?: string | null
@@ -225,6 +229,7 @@ export type Database = {
           id: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           building?: string | null
           created_at?: string
@@ -256,6 +261,7 @@ export type Database = {
           scheduled_date: string
           status: Database["public"]["Enums"]["maintenance_status"]
         }
+        ComputedFields: never
         Insert: {
           completed_date?: string | null
           cost?: number | null
@@ -297,6 +303,7 @@ export type Database = {
           full_name: string
           id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string | null
@@ -317,6 +324,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
